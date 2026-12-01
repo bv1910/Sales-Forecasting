@@ -89,17 +89,6 @@ Total forecast sales for 2019 are about 899K, roughly 24% higher than 2018 actua
 - **Modelling seasonality pays off.** Explicitly modelling seasonality (Holt-Winters and month-based regression) significantly improves accuracy over a simple repeat-last-year approach.
 - **Some months are hard to predict.** The remaining error comes mostly from irregular spikes in individual months, which monthly-level models cannot fully capture.
 
-## Recommendations
-
-- Increase inventory and marketing spend ahead of the September to December peak.
-- Run promotions in January and February to lift the weakest months.
-- Retrain the model as new monthly data becomes available to keep the forecast current.
-
-## Possible Improvements
-
-- Forecast at the category or region level for more detailed planning.
-- Try SARIMA, Prophet or gradient-boosting models with lag features as more history becomes available.
-- Add external factors such as holidays and promotions.
 
 ## Repository Structure
 
